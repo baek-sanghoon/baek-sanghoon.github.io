@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Preprints · Sanghoon Baek</title>
 <meta name="author" content="Sanghoon Baek">
-<meta name="description" content="Mathematics preprints by Sanghoon Baek, with links to abstracts, full texts and BibTeX citations.">
+<meta name="description" content="Mathematics preprints by Sanghoon Baek, with abstracts and links to arXiv and PDF files.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23183338'/%3E%3Ctext x='32' y='49' text-anchor='middle' font-size='51' font-style='italic' font-family='Georgia,serif' fill='white'%3EB%3C/text%3E%3C/svg%3E">
 <style>
 :root{--ink:#192f34;--link:#155860;--rust:#934128;--rule:#d6dcd7;--sans:Arial,Helvetica,sans-serif}
@@ -37,8 +37,11 @@ details{display:contents}
 summary{list-style:none}
 summary::-webkit-details-marker{display:none}
 details[open] summary svg{transform:rotate(180deg)}
-pre{flex:0 0 100%;min-width:0;margin:9px 0 0;padding:14px 17px;white-space:pre-wrap;overflow-wrap:anywhere;background:#f0f3f0;border-left:2px solid #67888b;font:13px/1.5 Consolas,monospace;user-select:all}
-code{font:inherit}
+.coauthor{font-size:15px;margin-top:3px;line-height:1.4;color:#455e61}
+.abstract{flex:0 0 100%;min-width:0;margin:9px 0 0;padding:14px 17px;background:#f0f3f0;border-left:2px solid #67888b;font:16px/1.6 Georgia,"Times New Roman",serif}
+.abstract p+p{margin-top:.65em}
+.math{white-space:nowrap}
+sup,sub{font-size:.76em;line-height:0}
 @media(max-width:640px){
  main{margin-top:32px}
  header{gap:14px;align-items:flex-start;margin-bottom:30px}
@@ -52,14 +55,15 @@ code{font:inherit}
  article{padding:18px 0 12px}
  .links{gap:0 clamp(12px,4vw,20px)}
  .links a,summary{min-height:38px}
- pre{font-size:12px;padding:10px}
+ .abstract{font-size:15px;padding:10px 12px}
+ .coauthor{font-size:14px}
 }
 @media(max-width:350px){
  header{gap:7px}
  .portrait{width:62px}
  address{font-size:12.5px}
 }
-@media print{body{background:white}main{margin:0;width:100%}article{break-inside:avoid}details,summary,pre{display:none}}
+@media print{body{background:white}main{margin:0;width:100%}article{break-inside:avoid}summary{display:none}.abstract{border:none;padding:0;background:none}}
 </style>
 </head>
 <body>
@@ -85,6 +89,23 @@ code{font:inherit}
   <section aria-labelledby="preprints">
     <h2 id="preprints">Preprints</h2>
     <!-- Add new preprints here, newest first. Each article is one entry. -->
+    <article id="paper-2612.28954">
+      <div class="paper">
+        <h3><a href="https://arxiv.org/abs/2612.28954">Suslin’s Conjecture on the group SK<sub>1</sub> of a central simple algebra</a></h3>
+        <p class="coauthor">with Alexander Merkurjev</p>
+        <div class="links">
+          <a class="pdf" href="https://arxiv.org/pdf/2612.28954" aria-label="PDF of arXiv:2612.28954"><svg aria-hidden="true"><use href="#file"/></svg>PDF</a>
+          <a href="https://arxiv.org/abs/2612.28954">arXiv:2612.28954<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <details>
+            <summary>Abstract<svg aria-hidden="true"><use href="#chevron"/></svg></summary>
+            <div class="abstract">
+              <p>In 1991, A. Suslin conjectured that if the index of a central simple algebra <i>A</i> is not square-free, then the reduced Whitehead group of <i>A</i> is nontrivial generically. We prove this conjecture. An immediate application is that the algebraic group <span class="math">SL<sub>1</sub>(<i>A</i>)</span> of reduced norm 1 elements in such an algebra <i>A</i> is not a retract rational variety.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </article>
+
     <article id="paper-2612.02046">
       <div class="paper">
         <h3><a href="https://arxiv.org/abs/2612.02046">Essential dimension of simple algebras in characteristic <i>p</i></a></h3>
@@ -92,15 +113,11 @@ code{font:inherit}
           <a class="pdf" href="https://arxiv.org/pdf/2612.02046" aria-label="PDF of arXiv:2612.02046"><svg aria-hidden="true"><use href="#file"/></svg>PDF</a>
           <a href="https://arxiv.org/abs/2612.02046">arXiv:2612.02046<svg aria-hidden="true"><use href="#arrow"/></svg></a>
           <details>
-            <summary>BibTeX<svg aria-hidden="true"><use href="#chevron"/></svg></summary>
-            <pre><code>@misc{BaekCharacteristic,
-  author = {Baek, Sanghoon},
-  title = {Essential dimension of simple algebras in characteristic {$p$}},
-  eprint = {2612.02046},
-  archivePrefix = {arXiv},
-  primaryClass = {math.RA},
-  url = {https://arxiv.org/abs/2612.02046}
-}</code></pre>
+            <summary>Abstract<svg aria-hidden="true"><use href="#chevron"/></svg></summary>
+            <div class="abstract">
+              <p>We determine the essential <i>p</i>-dimension of central simple algebras in characteristic <i>p</i>, which completes the computation over all fields. For algebras of degree <span class="math"><i>p</i><sup><i>n</i></sup></span> and exponent dividing <span class="math"><i>p</i><sup><i>m</i></sup></span>, where <span class="math">1 ≤ <i>m</i> ≤ <i>n</i></span> and <span class="math"><i>n</i> ≥ 2</span>, the value is <span class="math"><i>p</i><sup>2<i>n</i>−2</sup> + <i>p</i><sup><i>n</i>−<i>m</i></sup></span> if <span class="math">(<i>p</i>, <i>m</i>) ≠ (2, 1)</span>, and <span class="math">2<sup>2<i>n</i>−4</sup> + 2<sup><i>n</i>−1</sup></span> if <span class="math">(<i>p</i>, <i>m</i>) = (2, 1)</span>. For the lower bounds, we specialize Brauer classes split by an unramified extension to classes of torsors under tori.</p>
+              <p>In characteristic 2, we show that the essential dimension is 5 for PGL(4) and 8 for algebras of degree 8 and exponent dividing 2, as in characteristic different from 2. As applications, we determine the essential <i>p</i>-dimension of split simple groups of type <i>A</i> in characteristic <i>p</i> and show that over an arbitrary field the essential dimension of PGL(12) is 5 if the field contains all cube roots of unity and 6 otherwise. In characteristic <i>p</i>, we also prove the existence of noncrossed products of exponent <i>p</i>.</p>
+            </div>
           </details>
         </div>
       </div>
@@ -113,15 +130,10 @@ code{font:inherit}
           <a class="pdf" href="https://arxiv.org/pdf/2611.13747" aria-label="PDF of arXiv:2611.13747"><svg aria-hidden="true"><use href="#file"/></svg>PDF</a>
           <a href="https://arxiv.org/abs/2611.13747">arXiv:2611.13747<svg aria-hidden="true"><use href="#arrow"/></svg></a>
           <details>
-            <summary>BibTeX<svg aria-hidden="true"><use href="#chevron"/></svg></summary>
-            <pre><code>@misc{BaekNoncrossed,
-  author = {Baek, Sanghoon},
-  title = {Essential {$p$}-dimension of simple algebras and noncrossed products of prime exponent},
-  eprint = {2611.13747},
-  archivePrefix = {arXiv},
-  primaryClass = {math.AG},
-  url = {https://arxiv.org/abs/2611.13747}
-}</code></pre>
+            <summary>Abstract<svg aria-hidden="true"><use href="#chevron"/></svg></summary>
+            <div class="abstract">
+              <p>Let <i>p</i> be a prime and <i>F</i> a field of characteristic different from <i>p</i>. For integers <span class="math"><i>n</i> ≥ 2</span> and <span class="math">1 ≤ <i>m</i> ≤ <i>n</i></span>, we complete the determination of the essential <i>p</i>-dimension of the class of central simple algebras of degree <span class="math"><i>p</i><sup><i>n</i></sup></span> and exponent dividing <span class="math"><i>p</i><sup><i>m</i></sup></span>. In particular, we have <span class="math">ed<sub><i>p</i></sub>(PGL(<i>p</i><sup><i>n</i></sup>)) = <i>p</i><sup>2<i>n</i>−2</sup> + 1</span>, extending a result of Merkurjev for <span class="math"><i>n</i> = 2</span>. Using the comparison theorem of Chernousov and Merkurjev, we also determine the essential <i>p</i>-dimension of every split simple group of type <i>A</i>. To obtain the lower bounds, we apply a theorem of Ofek to block centralizers. As an application, we prove the existence of division algebras of exponent <i>p</i> over field extensions of <i>F</i> which remain noncrossed products after any field extension of degree prime to <i>p</i>, and answer in the negative a problem in the survey by Auel, Brussel, Garibaldi, and Vishne. The algebras can be chosen to have degree <span class="math"><i>p</i><sup><i>n</i></sup></span> for every <span class="math"><i>n</i> ≥ 3</span> if <i>p</i> is odd and every <span class="math"><i>n</i> ≥ 4</span> if <span class="math"><i>p</i> = 2</span>. For <span class="math"><i>p</i> = 2</span> and every <span class="math"><i>n</i> ≥ 3</span>, we also determine the essential 2-dimensions of the classes of central simple algebras of degree <span class="math">2<sup><i>n</i></sup></span> with orthogonal involution and with symplectic involution.</p>
+            </div>
           </details>
         </div>
       </div>
